@@ -11,6 +11,9 @@ app.get('/', (req, res) => {
 app.get('/yoong', (req, res) => {
   res.send('Hello yoong');
 });
+app.get('/cat', (req, res) => {
+  res.send('Meow');
+});
 // 쉬프트 + 방향키 => 코드 선택
 // end키 => 끝까지 코드 선택
 // alt + 쉬프트 + 방향키 아래 => 코드 복사
